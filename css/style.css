@@ -1,0 +1,180 @@
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #343a40;
+}
+header {
+  display: grid;
+  grid-template-rows: 3 auto;
+}
+header {
+  padding: 20px;
+  text-align: center;
+  background-color: #343a40;
+}
+.head {
+  display: grid;
+  align-items: center;
+}
+nav {
+  margin-top: 10px;
+  color: #288cff;
+  padding: 10px;
+}
+nav ul {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 20px;
+  list-style: none;
+}
+a {
+  color: #288cff;
+  text-decoration: none;
+  display: block;
+  padding: 10px 20px;
+}
+.a1 {
+  display: grid;
+  grid-column: 1/2;
+}
+.a2 {
+  display: grid;
+  grid-column: 2/3;
+}
+.a3 {
+  grid-column: 3/4;
+}
+.head a:hover{
+  color: #007bff;
+  background-color: #fff;
+  cursor: pointer;
+  transform: scale(1.2);
+  border-radius: 10px;
+}
+
+.sobre {
+  margin: 40px;
+  border-radius: 30px;
+  background-color: #000;
+  color: #288cff;
+  display: grid;
+  grid-template-areas:
+    " foto apresentacao"
+    " foto qualidade";
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows: auto auto;
+  gap: 20px;
+  padding: 50px;
+}
+.apresentacao {
+  grid-area: apresentacao;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  grid-template-rows: 50px 70px;
+  height: 300px;
+  gap: 30px;
+}
+.foto {
+    grid-area: foto;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.foto-perfil {
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    border-radius: 20px;
+}
+.qualidades {
+    grid-area: qualidade;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: auto auto;
+    align-items: center;
+    justify-items: center;
+    gap: 15px;
+    padding: 10px;
+    align-self: start;
+    margin-top: -40px;
+}
+
+.minha {
+    grid-column: 1 / 6;
+    grid-row: 1;
+    text-align: center;
+    margin: 0;
+}
+
+.php, .css, .html, .MSQl, .js {
+    flex: 1;
+    min-width: 100px;
+    text-align: center;
+    padding: 15px;
+    background-color: #142c47;
+    border-radius: 30px;
+    border: 1px solid #288cff;
+}
+
+.projetos {
+    margin: 40px;
+    border-radius: 30px;
+    background-color: #000;
+    color: #288cff;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+}
+
+.contato {
+    margin: 40px;
+    border-radius: 30px;
+    background-color: #000;
+    color: #288cff;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 50px;
+}
+.email, .whatsapp {
+    flex: 1;
+    max-width: 20px;
+    text-align: center;
+    padding: 15px;
+    background-color: #142c47;
+    border-radius: 30px;
+    border: 1px solid #288cff;
+}
+footer {
+     margin: 40px;
+    border-radius: 30px;
+    background-color: #000;
+    color: #288cff;
+    gap: 20px;
+    padding: 50px;
+}
+.projeto1:hover,
+.projeto2:hover,
+.projeto3:hover {
+    color: #007bff;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 25px;
+}
+.projeto1, .projeto2, .projeto3 {
+    flex: 1;
+    min-width: 100px;
+    text-align: center;
+    padding: 15px;
+    background-color: #142c47;
+    border-radius: 30px;
+    border: 1px solid #288cff;
+    margin-top: 20px;
+}   
+
